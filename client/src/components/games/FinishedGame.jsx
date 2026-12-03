@@ -4,7 +4,7 @@ import { Check, X, Minus } from "lucide-react";
 import styles from "./FinishedGame.module.css";
 
 const FinishedGame = ({ game, myPick }) => {
-  const winnerName = teamName(game, game.winner_id);
+  const pickName = myPick ? teamName(game, myPick.predicted_winner_id) : null;
   const awayWon = game.winner_id === game.away_team_id;
   const homeWon = game.winner_id === game.home_team_id;
 
@@ -44,7 +44,7 @@ const FinishedGame = ({ game, myPick }) => {
       <div className={styles.pick}>
         {myPick !== undefined && (
           <span className={styles.pickText}>
-            Your pick: <strong>{winnerName}</strong>
+            Your pick: <strong>{pickName}</strong>
           </span>
         )}
         {badge}

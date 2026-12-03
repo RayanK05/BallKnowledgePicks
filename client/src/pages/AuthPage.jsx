@@ -40,7 +40,7 @@ const AuthPage = () => {
         </h1>
 
         <h2 className={styles.tagline}>Call every game before tip-off</h2>
-        <p className={styles.description}>Features icnlude:</p>
+        <p className={styles.description}>Features include:</p>
 
         <ul className={styles.features}>
           {features.map(({ icon: Icon, text }) => (
